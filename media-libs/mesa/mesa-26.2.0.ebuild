@@ -55,7 +55,7 @@ RDEPEND="
 	unwind? ( sys-libs/libunwind )
 	lm-sensors? ( sys-apps/lm_sensors:= )
 	opencl? (
-		>=virtual/opencl-3
+		>=virtual/opencl-0
 		dev-libs/libclc[spirv(-)]
 		>=dev-util/spirv-tools-1.3.231.0
 		virtual/libelf:0=
@@ -177,7 +177,7 @@ BDEPEND="
 	opencl? (
 		>=virtual/rust-1.62.0
 		>=dev-util/bindgen-0.58.0
-		>=dev-build/meson-1.3.1
+		>=dev-util/meson-1.3.1
 	)
 	dev-util/bindgen
 	sys-devel/bison
