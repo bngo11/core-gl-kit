@@ -8,7 +8,7 @@ inherit cmake python-any-r1
 
 DESCRIPTION="Khronos reference front-end for GLSL and ESSL, and sample SPIR-V generator"
 HOMEPAGE="https://www.khronos.org/opengles/sdk/tools/Reference-Compiler/ https://github.com/KhronosGroup/glslang"
-SRC_URI="https://github.com/KhronosGroup/glslang/tarball/e1b562a8bed273a02f30b59b66a5d499793cede5 -> glslang-16.6.0-e1b562a.tar.gz"
+SRC_URI="https://github.com/KhronosGroup/glslang/tarball/d1af4663be4afac702c852479b233a93272165b9 -> glslang-16.7.0-d1af466.tar.gz"
 
 LICENSE="BSD"
 SLOT="0"
