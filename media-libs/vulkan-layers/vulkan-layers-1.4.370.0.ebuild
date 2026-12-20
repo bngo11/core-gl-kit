@@ -9,7 +9,7 @@ inherit cmake-utils python-any-r1
 
 DESCRIPTION="Vulkan Validation Layers"
 HOMEPAGE="https://github.com/KhronosGroup/Vulkan-ValidationLayers"
-SRC_URI="https://github.com/KhronosGroup/Vulkan-ValidationLayers/tarball/15c64e73db67e27ff0215708fbe48684a35c6827 -> Vulkan-ValidationLayers-1.4.363.0-15c64e7.tar.gz"
+SRC_URI="https://github.com/KhronosGroup/Vulkan-ValidationLayers/tarball/8f746234a8b4db6e0f1f2c24124b9135d7a4b81f -> Vulkan-ValidationLayers-1.4.370.0-8f74623.tar.gz"
 
 LICENSE="Apache-2.0"
 SLOT="0"
@@ -20,9 +20,9 @@ RESTRICT="network-sandbox"
 BDEPEND=">=dev-util/cmake-3.10.2"
 DEPEND="
 	>=dev-util/glslang-16.7.0
-	>=dev-util/spirv-tools-1.4.363.0
-	>=dev-util/vulkan-headers-1.4.363.0
-	>=media-libs/vulkan-utils-1.4.363.0
+	>=dev-util/spirv-tools-1.4.370.0
+	>=dev-util/vulkan-headers-1.4.370.0
+	>=media-libs/vulkan-utils-1.4.370.0
 	${PYTHON_DEPS}
 	dev-cpp/robin-hood-hashing
 	wayland? ( dev-libs/wayland:= )

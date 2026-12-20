@@ -1,11 +1,11 @@
-BDEPEND=>=dev-util/cmake-3.10.2 dev-util/ninja >=dev-util/cmake-3.9.6
+BDEPEND=dev-util/ninja >=dev-util/cmake-3.9.6
 DEFINED_PHASES=compile configure install prepare test
-DESCRIPTION=Vulkan Header files and API registry
+DESCRIPTION=Machine-readable files for the SPIR-V Registry
 EAPI=7
-HOMEPAGE=https://github.com/KhronosGroup/Vulkan-Headers
+HOMEPAGE=https://www.khronos.org/registry/spir-v/ https://github.com/KhronosGroup/SPIRV-Headers
 KEYWORDS=*
-LICENSE=Apache-2.0
+LICENSE=MIT
 SLOT=0
-SRC_URI=https://github.com/KhronosGroup/Vulkan-Headers/tarball/6802bb4733b63ed5efd3adb308a6c885ef180ea1 -> Vulkan-Headers-1.4.363.0-6802bb4.tar.gz
+SRC_URI=https://github.com/KhronosGroup/SPIRV-Headers/tarball/fb1379425b16e58dcbdda7be0f8604a7f5cdce78 -> SPIRV-Headers-1.4.370.0-fb13794.tar.gz
 _eclasses_=cmake-utils	77cd39e6009811bf97a59d91ffd5b54f	eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	ninja-utils	e7575bc4a90349d76e72777013b2bbc2	toolchain-funcs	24921b57d6561d87cbef4916a296ada4	xdg-utils	14d00d009167652b1fa363e55effe213
-_md5_=5558a64c68131fccfad9cb4a7d0fd8e0
+_md5_=4f20d6bfd859c1bd8cd2b72ceaf7d75f

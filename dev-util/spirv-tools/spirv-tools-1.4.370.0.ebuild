@@ -6,7 +6,7 @@ MY_PN=SPIRV-Tools
 PYTHON_COMPAT=( python3+ )
 inherit cmake-utils python-any-r1
 
-SRC_URI="https://github.com/KhronosGroup/SPIRV-Tools/tarball/ef96ed763b43b59b33b31b362f09a02b729fa1c9 -> SPIRV-Tools-1.4.363.0-ef96ed7.tar.gz"
+SRC_URI="https://github.com/KhronosGroup/SPIRV-Tools/tarball/340b4c41f92610d914abbf3754ba2354856a580f -> SPIRV-Tools-1.4.370.0-340b4c4.tar.gz"
 
 DESCRIPTION="Provides an API and commands for processing SPIR-V modules"
 HOMEPAGE="https://github.com/KhronosGroup/SPIRV-Tools"
@@ -19,7 +19,7 @@ KEYWORDS="*"
 RESTRICT="test"
 
 COMMON_DEPEND="
-	>=dev-util/spirv-headers-1.4.363.0
+	>=dev-util/spirv-headers-1.4.370.0
 "
 DEPEND="${COMMON_DEPEND}"
 RDEPEND=""

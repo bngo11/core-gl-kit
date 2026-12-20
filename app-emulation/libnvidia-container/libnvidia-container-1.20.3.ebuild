@@ -8,7 +8,7 @@ DESCRIPTION="NVIDIA container runtime library and nvidia-container-cli tool"
 HOMEPAGE="https://github.com/NVIDIA/libnvidia-container"
 SRC_URI="
     
-	    https://github.com/NVIDIA/libnvidia-container/tarball/d58149f15402dc202527e2e01a8153e8292577c8 -> libnvidia-container-1.20.1-d58149f.tar.gz
+	    https://github.com/NVIDIA/libnvidia-container/tarball/aeb5c38f3da282f5e0c99308989ce97d40c37dd8 -> libnvidia-container-1.20.3-aeb5c38.tar.gz
 	
 	    https://github.com/NVIDIA/nvidia-modprobe/tarball/149440ca0654d928f27df5ebff485a122bfe43b1 -> nvidia-modprobe-550.54.14-149440c.tar.gz
 	

@@ -7,7 +7,7 @@ inherit cmake-utils python-any-r1
 
 DESCRIPTION="Official Vulkan Tools and Utilities for Windows, Linux, Android, and MacOS"
 HOMEPAGE="https://github.com/KhronosGroup/Vulkan-Tools"
-SRC_URI="https://github.com/KhronosGroup/Vulkan-Tools/tarball/6fe2055cf2fa921d52a4c6a31528cfc279a6977f -> Vulkan-Tools-1.4.363.0-6fe2055.tar.gz"
+SRC_URI="https://github.com/KhronosGroup/Vulkan-Tools/tarball/3013c784b9227d953e405510c176fe6145c01da4 -> Vulkan-Tools-1.4.370.0-3013c78.tar.gz"
 
 LICENSE="Apache-2.0"
 SLOT="0"
