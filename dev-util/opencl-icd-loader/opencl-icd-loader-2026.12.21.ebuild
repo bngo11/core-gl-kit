@@ -6,7 +6,7 @@ inherit cmake multibuild prefix
 
 DESCRIPTION="Official Khronos OpenCL ICD Loader"
 HOMEPAGE="https://github.com/KhronosGroup/OpenCL-ICD-Loader"
-SRC_URI="https://github.com/KhronosGroup/OpenCL-ICD-Loader/tarball/b7bd2803acc779c03d96588e9ca9e9568a18698a -> OpenCL-ICD-Loader-2026.05.29-b7bd280.tar.gz"
+SRC_URI="https://github.com/KhronosGroup/OpenCL-ICD-Loader/tarball/0681b9e7c4dca4ce378cf09dbf299de28ff545ac -> OpenCL-ICD-Loader-2026.12.21-0681b9e.tar.gz"
 
 LICENSE="Apache-2.0"
 SLOT="0"
