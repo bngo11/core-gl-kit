@@ -6,14 +6,14 @@ inherit meson
 
 DESCRIPTION="X.Org combined protocol headers"
 HOMEPAGE="https://cgit.freedesktop.org/xorg/proto/xorgproto/"
-SRC_URI="https://gitlab.freedesktop.org/xorg/proto/xorgproto/-/archive/6d3907b6d5dc4aa7d7ee6ee5d7d8714e7466630b/xorgproto-6d3907b6d5dc4aa7d7ee6ee5d7d8714e7466630b.tar.gz -> xorg-proto-2026.1.tar.gz"
+SRC_URI="https://gitlab.freedesktop.org/xorg/proto/xorgproto/-/archive/e908ba8a181e09ca7dcd21c041f148487a0d37d9/xorgproto-e908ba8a181e09ca7dcd21c041f148487a0d37d9.tar.gz -> xorg-proto-2026.2.tar.gz"
 KEYWORDS="*"
 
 LICENSE="GPL-2 MIT"
 SLOT="0"
 
 RDEPEND="
-    =x11-proto/applewmproto-1.4.2*:0/stub
+    =x11-proto/applewmproto-1.5.0*:0/stub
     =x11-proto/bigreqsproto-1.1.2*:0/stub
     =x11-proto/compositeproto-0.4.2*:0/stub
     =x11-proto/damageproto-1.2.1*:0/stub
@@ -54,8 +54,8 @@ RDEPEND="
     =x11-proto/xwaylandproto-1.0*:0/stub"
 
 post_src_unpack() {
-	shadir="${WORKDIR}"/xorgproto-6d3907b6d5dc4aa7d7ee6ee5d7d8714e7466630b
-	shortdir="${WORKDIR}"/xorgproto-2026.1
+	shadir="${WORKDIR}"/xorgproto-e908ba8a181e09ca7dcd21c041f148487a0d37d9
+	shortdir="${WORKDIR}"/xorgproto-2026.2
 
 	if [ ! -d "${S}" ]; then
 		if [ -d "${shadir}" ]; then
