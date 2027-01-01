@@ -11,5 +11,5 @@ REQUIRED_USE=|| ( l10n_ja l10n_ko l10n_zh-CN l10n_zh-TW )
 RESTRICT=binchecks strip
 SLOT=0
 SRC_URI=l10n_ja? ( ) l10n_ko? ( ) l10n_zh-CN? ( ) l10n_zh-TW? ( )
-_eclasses_=font	3dc90e81a56122fc6ff169ff6b9ee85b
+_eclasses_=font	dd073b36fe3fd8b868c23bc23209db45
 _md5_=81812e646e92d542716e3211c5d1d771

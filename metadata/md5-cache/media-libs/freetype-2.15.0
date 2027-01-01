@@ -12,5 +12,5 @@ RDEPEND=>=sys-libs/zlib-1.2.8-r1 brotli? ( app-arch/brotli ) bzip2? ( >=app-arch
 RESTRICT=!bindist? ( bindist )
 SLOT=2
 SRC_URI=https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.xz -> freetype-2.15.0.tar.xz utils? ( https://download.savannah.gnu.org/releases/freetype/ft2demos-2.15.0.tar.xz -> ft2demos-2.15.0.tar.xz ) doc? ( https://download.savannah.gnu.org/releases/freetype/freetype-doc-2.15.0.tar.xz -> freetype-doc-2.15.0.tar.xz )
-_eclasses_=eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_eclasses_=eutils	6e6c2737b59a4b982de6fb3ecefd87f8	flag-o-matic	d0939f99dd528dd0c5ec25284877bf5c	libtool	f143db5a74ccd9ca28c1234deffede96	multilib	d410501a125f99ffb560b0c523cd3d1e	toolchain-funcs	24921b57d6561d87cbef4916a296ada4
 _md5_=5709da549b735f975278fce8158c7040
