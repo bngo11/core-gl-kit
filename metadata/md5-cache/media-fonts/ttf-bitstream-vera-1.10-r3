@@ -1,0 +1,12 @@
+DEFINED_PHASES=install postinst postrm setup
+DEPEND=X? ( >=x11-apps/mkfontscale-1.2.0 media-fonts/encodings )
+DESCRIPTION=Bitstream Vera font family
+EAPI=7
+HOMEPAGE=https://www.gnome.org/fonts/
+IUSE=X
+KEYWORDS=*
+LICENSE=BitstreamVera
+SLOT=0
+SRC_URI=mirror://gnome/sources/ttf-bitstream-vera/1.10/ttf-bitstream-vera-1.10.tar.bz2
+_eclasses_=font	3dc90e81a56122fc6ff169ff6b9ee85b
+_md5_=140ab9bfe5a9b84e5098313e6ed23260
