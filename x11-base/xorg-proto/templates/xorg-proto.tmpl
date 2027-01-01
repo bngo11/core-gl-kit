@@ -19,13 +19,17 @@ RDEPEND="
 
 post_src_unpack() {
 	shadir="${WORKDIR}"/{{ GITLAB_PROJ }}-{{ GITLAB_TAG }}
+	msdir="${WORKDIR}"/{{ GITLAB_PROJ }}-master
 	shortdir="${WORKDIR}"/{{ GITLAB_PROJ }}-{{ version }}
 
 	if [ ! -d "${S}" ]; then
 		if [ -d "${shadir}" ]; then
 			mv "${shadir}" "${S}" || die
+		else if [ -d "${msdir}" ]; then
+			mv "${msdir}" "${S}" || die
 		else if [ -d "${shortdir}" ]; then
 			mv "${shortdir}" "${S}" || die
+		fi
 		fi
 		fi
 	fi

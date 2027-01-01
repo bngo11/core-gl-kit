@@ -55,13 +55,17 @@ RDEPEND="
 
 post_src_unpack() {
 	shadir="${WORKDIR}"/xorgproto-e908ba8a181e09ca7dcd21c041f148487a0d37d9
+	msdir="${WORKDIR}"/xorgproto-master
 	shortdir="${WORKDIR}"/xorgproto-2026.2
 
 	if [ ! -d "${S}" ]; then
 		if [ -d "${shadir}" ]; then
 			mv "${shadir}" "${S}" || die
+		else if [ -d "${msdir}" ]; then
+			mv "${msdir}" "${S}" || die
 		else if [ -d "${shortdir}" ]; then
 			mv "${shortdir}" "${S}" || die
+		fi
 		fi
 		fi
 	fi
